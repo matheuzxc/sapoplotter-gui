@@ -1,0 +1,5 @@
+pandas
+numpy
+matplotlib>=3.8
+customtkinter
+pillow

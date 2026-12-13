@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sapoplotter"
+version = "2.0.0"
+description = "Plotagem cientifica de ensaios: series temporais, animacoes, Pareto e metricas (GUI + CLI)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "matplotlib>=3.8", "customtkinter", "pillow"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+sapoplotter-cli = "sapoplotter.cli.menu:main"
+
+[project.gui-scripts]
+sapoplotter = "sapoplotter.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["sapoplotter*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
